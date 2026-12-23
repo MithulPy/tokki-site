@@ -31,6 +31,8 @@ section .intro { color: var(--sub); font-size: 19px; max-width: 720px; margin: 0
 .split img { border-radius: 14px; box-shadow: 0 20px 50px rgba(0,0,0,.18); border: 1px solid var(--line); }
 .sizes { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 22px; align-items: end; }
 .sizes figure { margin: 0; } .sizes figcaption { margin-top: 10px; font-size: 15px; color: var(--sub); } .sizes figcaption b { color: var(--text); display: block; }
+.themes { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; } .themes figure { margin: 0; } .themes img { width: 100%; height: auto; border-radius: 14px; display: block; box-shadow: 0 10px 26px rgba(0,0,0,.18); } .themes figcaption { margin-top: 8px; font-size: 14px; color: var(--sub); text-align: center; }
+@media (max-width: 860px) { .themes { grid-template-columns: repeat(2, 1fr); } }
 .sizes img { border-radius: 14px; }
 ul.ticks { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; } ul.ticks li { padding-left: 30px; position: relative; } ul.ticks li::before { content: "✓"; position: absolute; left: 0; color: #1f9d55; font-weight: 800; }
 details.faq { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; margin-bottom: 10px; }
