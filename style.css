@@ -43,3 +43,5 @@ footer .wrap { display: flex; gap: 18px; flex-wrap: wrap; justify-content: space
 .doc { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; } .doc h1 { letter-spacing: -.02em; } .doc h2 { margin-top: 32px; font-size: 22px; }
 .todo { background: #fff4d6; color: #6b4b00; padding: 2px 6px; border-radius: 6px; }
 @media (max-width: 860px) { .hero .wrap, .split, .grid3, .sizes { grid-template-columns: 1fr; } header.top nav { display: none; } section { padding: 52px 0; } }
+.give { max-width: 960px; margin: 0 auto; padding: 48px 24px 72px; } .give-card { display: grid; grid-template-columns: 300px 1fr; gap: 44px; align-items: center; } .give h1 { font-size: clamp(32px, 4.4vw, 46px); letter-spacing: -.02em; line-height: 1.1; margin: 0 0 14px; } .give .lead { font-size: 19px; color: var(--sub); margin: 0 0 20px; } .give img { border-radius: 16px; } .give ul { margin-bottom: 26px; } .btn.heart { background: #c2255c; }
+@media (max-width: 760px) { .give-card { grid-template-columns: 1fr; } .give-card > img { max-width: 200px; } }

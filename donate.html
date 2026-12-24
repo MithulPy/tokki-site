@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consider donating to Tokki</title>
+<meta name="description" content="Tokki is free, with nothing locked. If it helps you, a small donation keeps it going.">
+<link rel="icon" href="img/favicon-32.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><img src="img/logo-128.png" alt="">Tokki</a></div></header>
+<main class="give"><div class="give-card">
+  <img src="img/theme-neko.png" width="387" height="531" alt="The Neko theme showing 47% of the Claude 5-hour limit used.">
+  <div>
+    <h1>Consider donating</h1>
+    <p class="lead">Tokki is free, and it stays free whether you donate or not. If it has saved you from hitting a limit mid-task, a small donation keeps it going.</p>
+    <ul class="ticks">
+      <li>Nothing is locked, for anyone.</li>
+      <li>No ads, no tracking, no data sold.</li>
+      <li>Made by one person. Donations go toward fixing Tokki when Claude or ChatGPT change, and toward new themes.</li>
+    </ul>
+    <!-- PAYMENT LINK: put your page's address in href, for example https://buymeacoffee.com/yourpage. While it's empty, the page says donations open soon. -->
+    <div id="open" hidden><a class="btn heart" id="pay" href="" rel="noopener">♥ Donate $2, $5, $10 or any amount</a><p class="small">Opens a secure payment page run by another company. Tokki never sees your card.</p></div>
+    <p id="soon"><b>Donations open soon.</b> Thank you for wanting to help.</p>
+    <p class="small">Can't donate? Telling one friend who uses Claude helps too.</p>
+  </div>
+</div></main>
+<script>
+  const pay = document.getElementById("pay");
+  if (/^https:/.test(pay.getAttribute("href"))) { document.getElementById("open").hidden = false; document.getElementById("soon").remove(); }
+</script>
+</body>
+</html>
